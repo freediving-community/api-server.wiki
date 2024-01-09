@@ -5,6 +5,7 @@
 - [CI & CD](https://github.com/freediving-community/api-server/wiki/CI-&-CD-%EA%B5%AC%EC%B6%95)
 
 ## 애플리케이션
+- [소셜 로그인]()
 
 ## DB
 - [ERD](https://www.erdcloud.com/d/Ekr7Dgk4X66ynSyxH)
